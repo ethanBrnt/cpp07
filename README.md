@@ -1,8 +1,8 @@
-# CPP Module 06 — Conversions de Types (Casts C++)
+# CPP Module 07 — Programmation Générique & Templates
 
-Étude des opérateurs de conversion explicite en **C++98** (`static_cast`, `reinterpret_cast`, `dynamic_cast`) à travers la détection de types scalaires, la sérialisation de pointeurs (`uintptr_t`) et l'identification dynamique à l'exécution (RTTI).
+Introduction aux **templates C++98** : écriture de fonctions génériques (`swap`, `min`, `max`, `iter`) et implémentation d'une classe conteneur paramétrée (`Array<T>`) avec gestion mémoire sécurisée et vérification des bornes.
 
 ```bash
 make
 ```
-<kbd>C++98</kbd> <kbd>Type Casting</kbd> <kbd>RTTI</kbd> <kbd>Serialization</kbd>
+<kbd>C++98</kbd> <kbd>Templates</kbd> <kbd>Generic Programming</kbd> <kbd>Makefile</kbd>
